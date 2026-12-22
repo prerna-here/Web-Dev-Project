@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            color: #2b2b2b;
+            margin: 0;
+            padding: 35px 15px;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-radius: 10px;
+            padding: 28px 32px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07);
+            border: 1px solid #e2e8f0;
+            margin-bottom: 26px;
+        }
+
+        .page-header {
+            background-color: #16325c;
+            color: #ffffff;
+            padding: 22px 32px;
+            border-radius: 10px 10px 0 0;
+            border-bottom: 4px solid #e0a800;
+        }
+
+        .page-header h1 {
+            margin: 0;
+            font-size: 24px;
+            letter-spacing: 0.3px;
+        }
+
+        .page-header p {
+            margin: 4px 0 0;
+            font-size: 14px;
+            color: #dbe4f0;
+        }
+
+        .form-card {
+            border-radius: 0 0 10px 10px;
+            border-top: none;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .form-row .form-group {
+            flex: 1;
+            min-width: 220px;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            font-size: 14px;
+            margin-bottom: 6px;
+            color: #1e293b;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 5px;
+            font-size: 14px;
+            box-sizing: border-box;
+            background-color: #f8fafc;
+            transition: border-color 0.2s, background-color 0.2s;
+        }
+
+        input:focus,
+        select:focus {
+            outline: none;
+            border-color: #16325c;
+            background-color: #ffffff;
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 20px;
+            padding: 6px 0;
+            flex-wrap: wrap;
+        }
+
+        .radio-option {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: normal;
+            font-size: 14px;
+            cursor: pointer;
+            margin-bottom: 0;
+        }
+
+        .radio-option input[type="radio"] {
+            accent-color: #16325c;
+            cursor: pointer;
+        }
+
+        .btn-submit {
+            background-color: #16325c;
+            color: #ffffff;
+            border: none;
+            padding: 11px 26px;
+            border-radius: 5px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            margin-top: 6px;
+        }
+
+        .btn-submit:hover {
+            background-color: #244b85;
+        }
+
+        h2 {
+            color: #16325c;
+            font-size: 19px;
+            margin: 0 0 16px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #e0a800;
+            display: inline-block;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14.5px;
+        }
+
+        th, td {
+            padding: 12px 14px;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        th {
+            background-color: #16325c;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        tr:hover {
+            background-color: #eef2f7;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Student Registration Form</h1>
+            <p>Rungta University, Bhilai &middot; Academic Session 2026&ndash;27</p>
+        </div>
+
+        <div class="card form-card">
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="course">Select Course</label>
+                        <select id="course" name="course" required>
+                            <option value="">-- Choose a course --</option>
+                            <option value="B.Tech CSE">B.Tech Computer Science &amp; Engineering</option>
+                            <option value="B.Tech AI & ML">B.Tech AI &amp; Machine Learning</option>
+                            <option value="BCA">Bachelor of Computer Applications (BCA)</option>
+                            <option value="B.Tech IT">B.Tech Information Technology</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender</label>
+                    <div class="radio-group">
+                        <label class="radio-option">
+                            <input type="radio" name="gender" value="Male" required> Male
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="gender" value="Female"> Female
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="gender" value="Other"> Other
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-submit">Register Student</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Registered Students List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Roll Number</th>
+                        <th>Course</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Pranav Dewangan</td>
+                        <td>RU26CSE001</td>
+                        <td>B.Tech CSE</td>
+                    </tr>
+                    <tr>
+                        <td>Aarav Sharma</td>
+                        <td>RU26CSE014</td>
+                        <td>B.Tech AI &amp; ML</td>
+                    </tr>
+                    <tr>
+                        <td>Neha Verma</td>
+                        <td>RU26BCA022</td>
+                        <td>BCA</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
